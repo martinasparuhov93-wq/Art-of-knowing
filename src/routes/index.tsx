@@ -76,7 +76,7 @@ function Landing() {
         <div className="relative mx-auto flex h-[26rem] w-full max-w-sm items-center justify-center sm:h-[30rem]">
           <QuestionCard faceUp={false} className="absolute -rotate-[9deg] translate-x-[-14%] translate-y-[4%]" />
           <QuestionCard faceUp className="absolute rotate-[5deg] translate-x-[8%]">
-            <QuestionText>Which of your traits do you think people misread most often?</QuestionText>
+            <QuestionText>Коя твоя черта според теб хората тълкуват погрешно най-често?</QuestionText>
           </QuestionCard>
         </div>
       </section>

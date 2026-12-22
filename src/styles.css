@@ -79,8 +79,8 @@
   --color-burgundy: var(--burgundy);
   --color-rose: var(--rose);
   --color-taupe: var(--taupe);
-  --font-serif: "Newsreader", "Iowan Old Style", Georgia, serif;
-  --font-sans: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Newsreader", "Literata", "Iowan Old Style", Georgia, serif;
+  --font-sans: "Hanken Grotesk", "Manrope", ui-sans-serif, system-ui, sans-serif;
   --shadow-card: var(--shadow-card);
   --shadow-soft: var(--shadow-soft);
 }
